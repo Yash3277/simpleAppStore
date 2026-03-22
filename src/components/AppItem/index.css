@@ -1,0 +1,52 @@
+/* Write your CSS here */
+.each-app-item {
+  height: 130px;
+  width: 120px;
+  margin: 5px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.image-2 {
+  height: 65px;
+  width: 65px;
+}
+.title {
+  margin-bottom: 0;
+  text-align: center;
+  color: #1e293b;
+  font-size: 15px;
+}
+@media (min-width: 768px) {
+  .each-app-item {
+    height: 180px;
+    width: 170px;
+    margin: 10px;
+  }
+  .image-2 {
+    height: 95px;
+    width: 95px;
+  }
+  .title {
+    font-size: 21px;
+    font-weight: 500;
+  }
+}
+@media (min-width:992px){
+  .each-app-item {
+    height: 210px;
+    width: 190px;
+    margin: 10px;
+  }
+  .image-2 {
+    height: 110px;
+    width: 110px;
+  }
+  .title {
+    font-size: 25px;
+    font-weight: 500;
+  }
+}

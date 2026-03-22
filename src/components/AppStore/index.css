@@ -1,0 +1,117 @@
+/* Write your CSS here */
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px;
+  font-family: 'Bree Serif';
+  background-image: linear-gradient(to Bottom, #fff1eb, #ace0f9);
+  background-size: cover;
+}
+.heading {
+  color: #1e293b;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.input-container {
+  border: 1px solid #7b8794;
+  background-color: transparent;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  padding-left: 15px;
+}
+.input-element {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 0;
+  font-family: 'Roboto';
+  margin-right: 0;
+  width: 100%;
+}
+.image-1 {
+  height: 20px;
+  width: 20px;
+}
+.tab-item-container {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 0;
+}
+.app-item-container {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-left: 0;
+}
+@media (min-width: 576px) {
+  .bg-container {
+    padding: 30px;
+  }
+  .app-item-container {
+    width: 60%;
+  }
+}
+@media (min-width: 768px) {
+  .bg-container {
+    padding: 50px;
+  }
+  .heading {
+    font-size: 45px;
+  }
+  .input-container {
+    padding: 5px;
+    margin-bottom: 25px;
+    width: 70%;
+  }
+  .input-element {
+    padding: 12px;
+    font-size: 22px;
+    padding-right: 90px;
+  }
+  .image-1 {
+    height: 30px;
+    width: 30px;
+  }
+  .app-item-container {
+    width: 88%;
+  }
+}
+@media (min-width: 992px) {
+  .bg-container {
+    padding: 60px;
+    padding-top: 80px;
+  }
+  .heading {
+    font-size: 55px;
+  }
+  .input-container {
+    padding: 5px;
+    margin-bottom: 25px;
+    width: 50%;
+  }
+  .input-element {
+    padding: 12px;
+    font-size: 22px;
+    padding-right: 90px;
+  }
+  .image-1 {
+    height: 30px;
+    width: 30px;
+  }
+  .app-item-container {
+    width: 85%;
+  }
+}
